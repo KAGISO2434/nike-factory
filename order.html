@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NIKE FACTORY — Place Order</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="order">
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">NIKE FACTORY</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="order.html" class="active">Place Order</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Place Your Order</h1>
+      <p>Fill in your details to order your selected Nike shoes.</p>
+    </section>
+
+    <section class="features">
+      <form class="order-form" action="#" method="post" style="background: rgba(0,0,0,0.6); padding: 2rem; border-radius: 10px;">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="product">Select Product:</label><br>
+        <select id="product" name="product">
+          <option>Air Max 270</option>
+          <option>Air Force 1</option>
+          <option>Nike React Infinity</option>
+          <option>Nike Court Vision</option>
+          <option>Kids' Nike Runner</option>
+        </select><br><br>
+
+        <label for="size">Size:</label><br>
+        <input type="text" id="size" name="size" placeholder="e.g., 9, 10.5, Kids 3" required><br><br>
+
+        <label for="qty">Quantity:</label><br>
+        <input type="number" id="qty" name="qty" min="1" value="1" required><br><br>
+
+        <button type="submit" class="btn">Submit Order</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 NIKE FACTORY. All rights reserved.</p>
+  </footer>
+
+  <p style="margin-top:10px;">Also find us at:</p>
+
+</body>
+</html>
